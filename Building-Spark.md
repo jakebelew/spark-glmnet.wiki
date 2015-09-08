@@ -8,10 +8,10 @@
 
     export MAVEN_OPTS="-Xmx2g -XX:MaxPermSize=512M -XX:ReservedCodeCacheSize=512m"
 
-### 3A.Building with build/mvn
+### 3A. Building with build/mvn (works)
 
     build/mvn --force -Pyarn -Phadoop-2.4 -Dhadoop.version=2.4.0 -DskipTests clean package
 
-### 3B. Building a Runnable Distribution
+### 3B. Building a Runnable Distribution (fails)
 
     ./make-distribution.sh --name custom-spark --tgz -Phadoop-2.4 -Pyarn
